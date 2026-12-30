@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "SceneVoice",
+    "slug": "scenevoice-app",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "ios": {
+      "bundleIdentifier": "com.scenevoice.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "SceneVoice uses the camera to describe what is in front of you.",
+        "NSMicrophoneUsageDescription": "SceneVoice listens for your voice commands.",
+        "NSSpeechRecognitionUsageDescription": "SceneVoice turns your speech into commands."
+      }
+    },
+    "android": {
+      "package": "com.scenevoice.app",
+      "permissions": ["CAMERA", "RECORD_AUDIO", "VIBRATE"]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "SceneVoice uses the camera to describe what is in front of you.",
+          "microphonePermission": "SceneVoice listens for your voice commands."
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "SceneVoice listens for your voice commands.",
+          "speechRecognitionPermission": "SceneVoice turns your speech into commands."
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}
